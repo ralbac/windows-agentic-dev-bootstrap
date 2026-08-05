@@ -1,5 +1,7 @@
 # windows-agentic-dev-bootstrap
 
+[![Doctor Smoke](https://github.com/ralbac/windows-agentic-dev-bootstrap/actions/workflows/doctor-smoke.yml/badge.svg)](https://github.com/ralbac/windows-agentic-dev-bootstrap/actions/workflows/doctor-smoke.yml)
+
 Bootstrap and verify a **Windows** toolchain for local agentic development (OpenCode-first, Codex-friendly).
 
 This is a practical kit, not a multi-agent framework.

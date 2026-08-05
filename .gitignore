@@ -33,3 +33,6 @@ node_modules/
 
 # Local doctor output
 doctor-report.json
+
+# Local tooling cache
+.atl/

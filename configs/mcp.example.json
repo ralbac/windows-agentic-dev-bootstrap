@@ -1,0 +1,40 @@
+{
+  "$schema_comment": "Example MCP server map for local agent harnesses. Copy and adapt. No secrets here.",
+  "mcpServers": {
+    "filesystem": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-filesystem",
+        "${workspaceFolder}"
+      ],
+      "enabled": true
+    },
+    "git": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-git",
+        "--repository",
+        "${workspaceFolder}"
+      ],
+      "enabled": false
+    },
+    "context7": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@upstash/context7-mcp"
+      ],
+      "enabled": false,
+      "env": {
+        "CONTEXT7_API_KEY": "${CONTEXT7_API_KEY}"
+      }
+    }
+  },
+  "notes": [
+    "Prefer env var references over inline secrets.",
+    "Disable servers you do not need.",
+    "OpenCode/Codex each have their own config path; this file is a portable starting point only."
+  ]
+}

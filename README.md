@@ -6,6 +6,8 @@ Bootstrap and verify a **Windows** toolchain for local agentic development (Open
 
 This is a practical kit, not a multi-agent framework.
 
+![Doctor output](docs/screenshots/doctor-output.png)
+
 ## Why it exists
 
 Setting up agent tooling on Windows is tedious and easy to get half-wrong:
